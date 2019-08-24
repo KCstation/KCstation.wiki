@@ -1,5 +1,6 @@
-Welcome to the tgstation wiki!
-
+Welcome to the KCstation wiki!<br>
+<br>
+Server adress: byond://185.223.31.196:58855<br>
 Byond client: http://www.byond.com/<br>
 TG Station Wiki: https://tgstation13.org/wiki/Main_Page<br>
 Original source code: https://github.com/tgstation/tgstation<br>
