@@ -1,5 +1,5 @@
 **Jobs/Access Levels**<br>
-The jobs could be reduced something like this:<br>
+The jobs could be reduced something like this so that a smaller map layout will work:<br>
 Captain<br>
 Administration (Head of Personell, Quarter Master, Janitor)<br>
 Security (Head of Security, Warden, Security Officer)<br>
