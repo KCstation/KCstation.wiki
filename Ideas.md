@@ -2,7 +2,7 @@
 The jobs could be reduced something like this so that a smaller map layout will work:<br>
 Captain<br>
 Administration (Head of Personell, Quarter Master, Janitor)<br>
-Security (Head of Security, Warden, Security Officer)<br>
+Security (gets removed, everyone gets a gun instead)<br>
 Engineer (Chief Engineer, Atmos Tech, Engineer)<br>
 Research&Development (Research Director, Roboticist, Scientist)<br>
 Medical (Chief Medical Officer, Chemist, Geneticist, Medical Doctor)<br>
@@ -14,5 +14,5 @@ Entertainment (Clown, Mime, Chaplain)<br>
 Assistant (open to everyone)<br>
 AI (Can only be build in game by research (takes a humans brain to build so reduces the crew by one))<br>
 <br>
-**Current Map layout idea:**<br>
-![](https://media.discordapp.net/attachments/604368220094464021/614717681572118528/Image1.jpg?width=1365&height=1365)
+**New Map layout idea:**<br>
+![](https://media.discordapp.net/attachments/604368220094464021/616155516359540756/Image1.jpg)
