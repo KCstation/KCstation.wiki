@@ -1,6 +1,6 @@
 Welcome to the KCstation wiki!<br>
 <br>
-Starter guide for new players: https://cdn.discordapp.com/attachments/604355707512553489/610861769308635146/Starter_Guide.pdf[Guide] <br>
+Starter guide for new players: [Guide](https://cdn.discordapp.com/attachments/604355707512553489/610861769308635146/Starter_Guide.pdf) <br>
 Server adress: byond://185.223.31.196:58855<br>
 Byond client: http://www.byond.com/<br>
 TG Station Wiki: https://tgstation13.org/wiki/Main_Page<br>
