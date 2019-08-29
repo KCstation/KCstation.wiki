@@ -1,8 +1,8 @@
 **Jobs/Access Levels**<br>
 The jobs could be reduced something like this so that a smaller map layout will work:<br>
 Captain<br>
-Administration (Head of Personell, Quarter Master, Janitor)<br>
-Security (gets removed, everyone gets a gun instead)<br>
+Command (Captain, Head of Personell, Quarter Master, Janitor)<br>
+~~Security (gets removed, everyone gets a gun instead)~~<br>
 Engineer (Chief Engineer, Atmos Tech, Engineer)<br>
 Research&Development (Research Director, Roboticist, Scientist)<br>
 Medical (Chief Medical Officer, Chemist, Geneticist, Medical Doctor)<br>
