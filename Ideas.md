@@ -15,4 +15,4 @@ Assistant (open to everyone)<br>
 AI (Can only be build in game by research (takes a humans brain to build so reduces the crew by one))<br>
 <br>
 **New Map layout idea:**<br>
-![](https://media.discordapp.net/attachments/604368220094464021/616155516359540756/Image1.jpg)
+![](https://media.discordapp.net/attachments/604368220094464021/616582044117499950/Image2.jpg?width=893&height=893)
