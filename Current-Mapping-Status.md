@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/624866864652222464/624879027492225044/KCStation-layout_03-map-03.png)
+![](https://media.discordapp.net/attachments/624866864652222464/630817534047682637/unknown.png?width=1263&height=1365)
